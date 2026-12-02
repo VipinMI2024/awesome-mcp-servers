@@ -116,6 +116,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [gtm-engineer-playbook (Othmane-Khadri)](https://github.com/Othmane-Khadri/gtm-engineer-playbook) - Various Claude Code skills for ICP building, signal scanning, and lead scoring.
 - [langsmith-mcp-server (langchain-ai)](https://github.com/langchain-ai/langsmith-mcp-server) - Integrates LangSmith tracing and observability tools into MCP-compliant workflows.
 - [amazon_sp_mcp (jay-trivedi)](https://github.com/jay-trivedi/amazon_sp_mcp) - Exposes Amazon Selling Partner API to query product listings, sales, orders, and inventory data.
+- [Agent Desk (Yellow Stake)](https://yellowstake.com/tools/agent-desk) - Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law.
 
 ### 8. WhatsApp & Messaging Automation
 
