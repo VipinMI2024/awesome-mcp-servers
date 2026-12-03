@@ -166,3 +166,4 @@ If you know of any other MCP servers that fit well into any of these categories,
 ## 📄 License
 
 This repository is licensed under the MIT License. See [LICENSE](LICENSE) for more details
+- [Desearch MCP (Desearch-ai)](https://github.com/Desearch-ai/mcp-desearch) - Official Desearch MCP server for web search, page extraction, and company search. ⭐
