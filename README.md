@@ -89,6 +89,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [scrapegraph-mcp (ScrapeGraphAI)](https://github.com/ScrapeGraphAI/scrapegraph-mcp) - Integrates ScrapeGraphAI's API, offering enterprise-grade AI-powered scraping capabilities. ⭐
 - [real-browser-mcp (ofershap)](https://github.com/ofershap/real-browser-mcp) - Controls users' active Chrome/Firefox sessions to preserve cookies, sessions, and logins.
 - [auth-fetch-mcp (ymw0407)](https://github.com/ymw0407/auth-fetch-mcp) - Opens local browser instances to capture and cache sessions for login-protected pages.
+- [Desearch MCP (Desearch-ai)](https://github.com/Desearch-ai/mcp-desearch) - Official Desearch MCP server for web search, page extraction, and company search. ⭐
 - [scrapeless-mcp-server (scrapeless-ai)](https://github.com/scrapeless-ai/scrapeless-mcp-server) - Official Scrapeless MCP server for browser automation, dynamic site scraping, and Google Trend/SERP searches.
 - [mcp-playwright (executeautomation)](https://github.com/executeautomation/mcp-playwright) - Playwright-based browser automation server for web navigation and data extraction.
 - [mobile-mcp (mobile-next)](https://github.com/mobile-next/mobile-mcp) - MCP server for iOS and Android application/device automation, emulator control, and mobile app scraping.
@@ -166,4 +167,3 @@ If you know of any other MCP servers that fit well into any of these categories,
 ## 📄 License
 
 This repository is licensed under the MIT License. See [LICENSE](LICENSE) for more details
-- [Desearch MCP (Desearch-ai)](https://github.com/Desearch-ai/mcp-desearch) - Official Desearch MCP server for web search, page extraction, and company search. ⭐
