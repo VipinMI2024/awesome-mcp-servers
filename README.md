@@ -44,6 +44,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [linkedin-mcp (southleft)](https://github.com/southleft/linkedin-mcp) - Focuses on AI-powered analytics, content creation, and engagement automation. ⭐
 - [linkedin-mcp-server (stickerdaniel)](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source server that allows AI assistants to read LinkedIn data through a logged-in browser session.
 - [linkedin-mcp-server (eliasbiondo)](https://github.com/eliasbiondo/linkedin-mcp-server) - FastMCP-based server designed for searching people, companies, and jobs.
+- [Linkedcamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp) - Official hosted MCP server for Linkedcamp LinkedIn and email outreach: campaigns, unified inbox, leads and analytics.
 - [twitter-mcp (EnesCinr)](https://github.com/EnesCinr/twitter-mcp) - MCP server for posting tweets and searching Twitter (X).
 - [x-mcp-server (DataWhisker)](https://github.com/DataWhisker/x-mcp-server) - Exposes 16+ tools including media uploads, engagement actions, and profile lookups on X.
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper) - Authenticated remote MCP server for X search, profile lookup, media downloads, webhooks, and write actions.
@@ -56,6 +57,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 ### 2. Email Automation
 
 - [gmail-mcp (shinzo-labs)](https://github.com/shinzo-labs/gmail-mcp) - Offers comprehensive Gmail API coverage, including settings management and labels.
+- [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server for drafting campaigns for subscribers, analyzing lead-capture forms, and building audience segments. ⭐
 - [resend-mcp (resend)](https://github.com/resend/resend-mcp) - Official Resend MCP server for sending emails and managing domains/contacts. ⭐
 - [outlook-mcp (ryaker)](https://github.com/ryaker/outlook-mcp) - Connects AI agents to Microsoft 365 Outlook using the Microsoft Graph API.
 - [outlook-desktop-mcp (Aanerud)](https://github.com/Aanerud/outlook-desktop-mcp) - Local MCP server interacting directly with Outlook Desktop app via COM or AppleScript.
@@ -69,6 +71,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: add https://api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Official remote MCP server (`https://mcp.leadsets.ai`) with Unlimited B2B Contact Data (paid plans; fair-use rate limits apply): search people and companies, enrich records and verify work emails.
+- [PeopleSearch.im](https://peoplesearch.im/mcp) - Official remote MCP server (`https://peoplesearch.im/api/mcp`, OAuth or API key): plain-English B2B people search, LinkedIn profiles and verified work emails for one person or a whole list of companies or names.
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Official remote MCP server (`https://api.sovereignsalesswarm.de/mcp`, OAuth 2.1, read-only): Read German public tenders and available evidence for your SovSales Radar profile.
 - [vibeprospecting-mcp (explorium-ai)](https://github.com/explorium-ai/vibeprospecting-mcp) - Remote B2B data access server for compiling lists, researching companies, and enriching contacts.
 
