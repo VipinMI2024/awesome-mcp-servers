@@ -133,6 +133,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 
 ### 9. Data Analytics & Reporting for Sales
 
+- [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) - Multi-platform sales analytics server connecting Shopify, Google Ads, Meta Ads, TikTok, Klaviyo, and Stripe for cross-channel ROAS, attribution, and revenue reporting.
 - [llmpulse-mcp (LLM Pulse)](https://github.com/LLM-Pulse/llmpulse-mcp) - Tracks AI search visibility, citations, sentiment, and share of voice for B2B reporting.
 - [server-postgres (modelcontextprotocol)](https://github.com/modelcontextprotocol/servers) - Standard PostgreSQL MCP server for executing queries and schema discovery. ⭐
 - [mcp-sqlite (jparkerweb)](https://github.com/jparkerweb/mcp-sqlite) - Comprehensive MCP server designed for SQLite database interaction.
