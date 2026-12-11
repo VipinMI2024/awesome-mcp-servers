@@ -77,6 +77,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [mcp-server-salesforce (tsmztech)](https://github.com/tsmztech/mcp-server-salesforce) - Focuses on integrating Claude with Salesforce for querying and managing records.
 - [odoo-mcp-pro (pantalytics)](https://github.com/pantalytics/odoo-mcp-pro) - Highly active repository designed as an AI connector for Odoo ERP data.
 - [MCP-Salesforce (smn2gnt)](https://github.com/smn2gnt/MCP-Salesforce) - Connector allowing LLMs to interact with Salesforce via SOQL and SOSL queries.
+- [notion-mcp-server (makenotion)](https://github.com/makenotion/notion-mcp-server) - Official Notion MCP server for searching workspaces, managing CRM databases, and updating pipeline pages. ⭐
 - [twenty-crm-mcp-server (mhenry3164)](https://github.com/mhenry3164/twenty-crm-mcp-server) - Open-source Twenty CRM client featuring CRUD operations, search, and schema discovery.
 - [salesforce-mcp-server (kablewy)](https://github.com/kablewy/salesforce-mcp-server) - TypeScript implementation using jsforce for CRM record search, queries, and metadata retrieval.
 - [hubspot-mcp (shinzo-labs)](https://github.com/shinzo-labs/hubspot-mcp) - Access and manage HubSpot CRM contacts, companies, deals, and associations.
@@ -84,6 +85,8 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [Skill_Seekers (yusufkaraaslan)](https://github.com/yusufkaraaslan/Skill_Seekers) - Transforms 17 source types (docs, repos, PDFs, Slack/Discord) into AI skills and RAG knowledge with 35 MCP tools.
 ### 5. Web Scraping & Prospecting
 
+- [apify-mcp-server (apify)](https://github.com/apify/apify-mcp-server) - Official Apify MCP server for running web scraping Actors to extract leads, company data, and social profiles. ⭐
+- [brightdata-mcp (brightdata)](https://github.com/brightdata/brightdata-mcp) - Official Bright Data MCP server for real-time web search, anti-bot scraping, and structured prospect data collection. ⭐
 - [firecrawl-mcp-server (firecrawl)](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for web scraping, crawling, and search. ⭐
 - [playwright-mcp (microsoft)](https://github.com/microsoft/playwright-mcp) - Official Playwright MCP server for browser automation and scraping. ⭐
 - [exa-mcp-server (exa-labs)](https://github.com/exa-labs/exa-mcp-server) - Official Exa MCP server for advanced AI-native web search, crawls, and LinkedIn/company search. ⭐
@@ -137,8 +140,10 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [mcp-bigquery-server (ergut)](https://github.com/ergut/mcp-bigquery-server) - Google BigQuery server providing database schemas and querying capabilities.
 - [mcp-gsheets (freema)](https://github.com/freema/mcp-gsheets) - Comprehensive Google Sheets API server for cell formatting, editing, and workbook management.
 - [netdata (netdata)](https://github.com/netdata/netdata) - Performance tracking and system metrics analytics for observability, logs, and processes.
+- [supabase-mcp (supabase)](https://github.com/supabase/mcp) - Official Supabase MCP server for querying Postgres sales databases, managing schemas, and running Edge Functions. ⭐
 ### 10. Calendar & Meeting Scheduling
 
+- [google-calendar-mcp (nspady)](https://github.com/nspady/google-calendar-mcp) - Google Calendar MCP server for checking availability, managing multi-calendar events, and scheduling meetings. ⭐
 - [mcp-google-workspace (j3k0)](https://github.com/j3k0/mcp-google-workspace) - Exposes Google Workspace APIs including Google Calendar and Gmail to AI agents.
 - [ms-365-mcp-server (softeria)](https://github.com/softeria/ms-365-mcp-server) - Microsoft 365 Graph client managing Outlook Calendar bookings and Exchange mails.
 
