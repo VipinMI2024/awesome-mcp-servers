@@ -70,6 +70,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 ### 3. Lead Generation & Enrichment
 
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: add https://api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.
+- [Lead Scorer](https://lead-scorer.com/docs/mcp) - Qualifies prospects against product-specific criteria, enriches contact records and tracks sales opportunities. (hosted)
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Official remote MCP server (`https://mcp.leadsets.ai`) with Unlimited B2B Contact Data (paid plans; fair-use rate limits apply): search people and companies, enrich records and verify work emails.
 - [PeopleSearch.im](https://peoplesearch.im/mcp) - Official remote MCP server (`https://peoplesearch.im/api/mcp`, OAuth or API key): plain-English B2B people search, LinkedIn profiles and verified work emails for one person or a whole list of companies or names.
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Official remote MCP server (`https://api.sovereignsalesswarm.de/mcp`, OAuth 2.1, read-only): Read German public tenders and available evidence for your SovSales Radar profile.
