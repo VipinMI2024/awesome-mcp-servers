@@ -67,6 +67,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [better-email-mcp (n24q02m)](https://github.com/n24q02m/better-email-mcp) - Node.js-based IMAP/SMTP server supporting App Passwords and auto-discovery for major email providers.
 - [inbox-zero (elie222)](https://github.com/elie222/inbox-zero) - Gmail integration adding inbox categorization, response suggestions, and follow-up tracking.
 - [google_workspace_mcp (taylorwilsdon)](https://github.com/taylorwilsdon/google_workspace_mcp) - Comprehensive Google Workspace integration with support for Calendar, Drive, Gmail, Docs, Sheets, and Chats.
+- [MCPMails (FlicLabs)](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, 85+ tools) for bare-metal custom-domain email outreach fleets plus physical USPS direct mail ABM (6x9 tracked QR postcards, First-Class letters, Certified Mail, EDDM) settled via Stripe or HTTP x402 Base USDC.
 ### 3. Lead Generation & Enrichment
 
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: add https://api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.
