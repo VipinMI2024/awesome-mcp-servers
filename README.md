@@ -77,9 +77,11 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 
 ### 4. CRM Integrations (HubSpot, Salesforce, etc.)
 
+- [airtable-mcp-server (domdomegg)](https://github.com/domdomegg/airtable-mcp-server) - Reads, writes, and inspects schemas in Airtable bases used for CRM and lead tracking.
 - [mcp-server-salesforce (tsmztech)](https://github.com/tsmztech/mcp-server-salesforce) - Focuses on integrating Claude with Salesforce for querying and managing records.
 - [odoo-mcp-pro (pantalytics)](https://github.com/pantalytics/odoo-mcp-pro) - Highly active repository designed as an AI connector for Odoo ERP data.
 - [MCP-Salesforce (smn2gnt)](https://github.com/smn2gnt/MCP-Salesforce) - Connector allowing LLMs to interact with Salesforce via SOQL and SOSL queries.
+- [monday-mcp (mondaycom)](https://github.com/mondaycom/mcp) - Official monday.com MCP server for managing CRM boards, pipelines, items, and dashboards. ⭐
 - [notion-mcp-server (makenotion)](https://github.com/makenotion/notion-mcp-server) - Official Notion MCP server for searching workspaces, managing CRM databases, and updating pipeline pages. ⭐
 - [twenty-crm-mcp-server (mhenry3164)](https://github.com/mhenry3164/twenty-crm-mcp-server) - Open-source Twenty CRM client featuring CRUD operations, search, and schema discovery.
 - [salesforce-mcp-server (kablewy)](https://github.com/kablewy/salesforce-mcp-server) - TypeScript implementation using jsforce for CRM record search, queries, and metadata retrieval.
@@ -131,6 +133,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [whatsapp-mcp (lharries)](https://github.com/lharries/whatsapp-mcp) - Go-based bridge connecting to WhatsApp Web with a Python MCP server. ⭐
 - [mac_messages_mcp (carterlasalle)](https://github.com/carterlasalle/mac_messages_mcp) - Accesses local macOS iMessage databases for analyzing history, managing contacts, and sending messages. ⭐
 - [telegram-mcp (chaindead)](https://github.com/chaindead/telegram-mcp) - Telegram MTProto API client for reading chats, managing groups, and retrieving histories.
+- [twilio-mcp (twilio-labs)](https://github.com/twilio-labs/mcp) - Official Twilio MCP server exposing messaging, WhatsApp, voice, and communication APIs. ⭐
 - [discord-mcp (SaseQ)](https://github.com/SaseQ/discord-mcp) - Connects AI agents to Discord channels, servers, and messaging using the Java Discord API.
 - [slack-mcp-server (korotovsky)](https://github.com/korotovsky/slack-mcp-server) - Integrates Slack direct messages, channels, and apps with smart history retrieval.
 - [whatsapp-mcp (felipeadeildo)](https://github.com/felipeadeildo/whatsapp-mcp) - SQLite-backed WhatsApp bridge allowing AI assistants to read, search, and send messages.
@@ -144,7 +147,9 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [mcp-clickhouse (ClickHouse)](https://github.com/ClickHouse/mcp-clickhouse) - Official ClickHouse database connector for querying enterprise analytics warehouses.
 - [mcp-bigquery-server (ergut)](https://github.com/ergut/mcp-bigquery-server) - Google BigQuery server providing database schemas and querying capabilities.
 - [mcp-gsheets (freema)](https://github.com/freema/mcp-gsheets) - Comprehensive Google Sheets API server for cell formatting, editing, and workbook management.
+- [mcp-server-mysql (benborla)](https://github.com/benborla/mcp-server-mysql) - Read-only MySQL MCP server for inspecting database schemas and running analytics queries. ⭐
 - [netdata (netdata)](https://github.com/netdata/netdata) - Performance tracking and system metrics analytics for observability, logs, and processes.
+- [shopify-mcp (GeLi2001)](https://github.com/GeLi2001/shopify-mcp) - Connects AI agents to the Shopify Admin API to query products, customers, orders, and inventory.
 - [supabase-mcp (supabase)](https://github.com/supabase/mcp) - Official Supabase MCP server for querying Postgres sales databases, managing schemas, and running Edge Functions. ⭐
 ### 10. Calendar & Meeting Scheduling
 
