@@ -76,6 +76,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [PeopleSearch.im](https://peoplesearch.im/mcp) - Official remote MCP server (`https://peoplesearch.im/api/mcp`, OAuth or API key): plain-English B2B people search, LinkedIn profiles and verified work emails for one person or a whole list of companies or names.
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Official remote MCP server (`https://api.sovereignsalesswarm.de/mcp`, OAuth 2.1, read-only): Read German public tenders and available evidence for your SovSales Radar profile.
 - [vibeprospecting-mcp (explorium-ai)](https://github.com/explorium-ai/vibeprospecting-mcp) - Remote B2B data access server for compiling lists, researching companies, and enriching contacts.
+- [traxy](https://docs.traxy.ai/integrations/ai-clients) - Official remote MCP server (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP + OAuth) for B2B teams to find B2B leads, run ICP prospecting, enrich contacts, and automate LinkedIn and email outbound with optional user approval. (hosted)
 
 ### 4. CRM Integrations (HubSpot, Salesforce, etc.)
 
