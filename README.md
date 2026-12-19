@@ -63,6 +63,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [outlook-desktop-mcp (Aanerud)](https://github.com/Aanerud/outlook-desktop-mcp) - Local MCP server interacting directly with Outlook Desktop app via COM or AppleScript.
 - [outlook-assistant (littlebearapps)](https://github.com/littlebearapps/outlook-assistant) - Managing email, calendar, and contacts directly from AI conversations.
 - [email-mcp (codefuturist)](https://github.com/codefuturist/email-mcp) - IMAP/SMTP email server supporting multi-account management, scheduling, and AI triage. ⭐
+- [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Official hosted read-only server for FirstSales campaigns, contacts, companies, deals, activities and mailbox warm-up data. (hosted)
 - [Gmail-MCP-Server (GongRzhe)](https://github.com/GongRzhe/Gmail-MCP-Server) - Lightweight Gmail server featuring automatic authentication for Claude Desktop.
 - [better-email-mcp (n24q02m)](https://github.com/n24q02m/better-email-mcp) - Node.js-based IMAP/SMTP server supporting App Passwords and auto-discovery for major email providers.
 - [inbox-zero (elie222)](https://github.com/elie222/inbox-zero) - Gmail integration adding inbox categorization, response suggestions, and follow-up tracking.
