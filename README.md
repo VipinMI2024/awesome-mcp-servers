@@ -80,7 +80,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 ### 4. CRM Integrations (HubSpot, Salesforce, etc.)
 
 - [airtable-mcp-server (domdomegg)](https://github.com/domdomegg/airtable-mcp-server) - Reads, writes, and inspects schemas in Airtable bases used for CRM and lead tracking.
-- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Looks up customers, leads, deals and estimates and prepares follow-up tasks for trade contractors. (hosted)
+- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - AI business management software for trades, contractors and small businesses. Manage leads, estimates and follow-ups. (hosted)
 - [mcp-server-salesforce (tsmztech)](https://github.com/tsmztech/mcp-server-salesforce) - Focuses on integrating Claude with Salesforce for querying and managing records.
 - [odoo-mcp-pro (pantalytics)](https://github.com/pantalytics/odoo-mcp-pro) - Highly active repository designed as an AI connector for Odoo ERP data.
 - [MCP-Salesforce (smn2gnt)](https://github.com/smn2gnt/MCP-Salesforce) - Connector allowing LLMs to interact with Salesforce via SOQL and SOSL queries.
