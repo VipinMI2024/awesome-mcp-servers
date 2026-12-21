@@ -138,6 +138,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [twilio-mcp (twilio-labs)](https://github.com/twilio-labs/mcp) - Official Twilio MCP server exposing messaging, WhatsApp, voice, and communication APIs. ⭐
 - [discord-mcp (SaseQ)](https://github.com/SaseQ/discord-mcp) - Connects AI agents to Discord channels, servers, and messaging using the Java Discord API.
 - [slack-mcp-server (korotovsky)](https://github.com/korotovsky/slack-mcp-server) - Integrates Slack direct messages, channels, and apps with smart history retrieval.
+- [Spur](https://www.spurnow.com/mcp) - Official Spur server for WhatsApp broadcasts, templates, segments, contacts and inbox conversations across WhatsApp, Instagram, Messenger, live chat and email. (hosted)
 - [whatsapp-mcp (felipeadeildo)](https://github.com/felipeadeildo/whatsapp-mcp) - SQLite-backed WhatsApp bridge allowing AI assistants to read, search, and send messages.
 
 ### 9. Data Analytics & Reporting for Sales
