@@ -129,6 +129,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [langsmith-mcp-server (langchain-ai)](https://github.com/langchain-ai/langsmith-mcp-server) - Integrates LangSmith tracing and observability tools into MCP-compliant workflows.
 - [amazon_sp_mcp (jay-trivedi)](https://github.com/jay-trivedi/amazon_sp_mcp) - Exposes Amazon Selling Partner API to query product listings, sales, orders, and inventory data.
 - [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) - Local screen and audio history search for retrieving meeting context. Requires a local recorder; source-available.
+- [Autotouch AI MCP (Autotouch-AI)](https://github.com/Autotouch-AI/autotouch-mcp) - Official remote OAuth 2.0 MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`) for [Autotouch AI](https://www.autotouch.ai): B2B account Research Tables, 5-provider verified email & mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, and 2-way Attio & HubSpot sync.
 
 ### 8. WhatsApp & Messaging Automation
 
