@@ -94,7 +94,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 
 - [apify-mcp-server (apify)](https://github.com/apify/apify-mcp-server) - Official Apify MCP server for running web scraping Actors to extract leads, company data, and social profiles. ⭐
 - [brightdata-mcp (brightdata)](https://github.com/brightdata/brightdata-mcp) - Official Bright Data MCP server for real-time web search, anti-bot scraping, and structured prospect data collection. ⭐
-- [firecrawl-mcp-server (firecrawl)](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for web scraping, crawling, and search. ⭐
+- [firecrawl-mcp-server (firecrawl)](https://github.com/firecrawl/firecrawl-mcp-server) - Firecrawl MCP server for web scraping, crawling, search, and B2B company and lead enrichment data providers (Apollo, FullEnrich, People Data Labs, Companies House) via [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/company). ⭐
 - [playwright-mcp (microsoft)](https://github.com/microsoft/playwright-mcp) - Official Playwright MCP server for browser automation and scraping. ⭐
 - [exa-mcp-server (exa-labs)](https://github.com/exa-labs/exa-mcp-server) - Official Exa MCP server for advanced AI-native web search, crawls, and LinkedIn/company search. ⭐
 - [tavily-mcp (tavily-ai)](https://github.com/tavily-ai/tavily-mcp) - Official Tavily MCP server for real-time web search and LLM-optimized scraping. ⭐
