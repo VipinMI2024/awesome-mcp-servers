@@ -75,6 +75,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Official remote MCP server (`https://mcp.leadsets.ai`) with Unlimited B2B Contact Data (paid plans; fair-use rate limits apply): search people and companies, enrich records and verify work emails.
 - [PeopleSearch.im](https://peoplesearch.im/mcp) - Official remote MCP server (`https://peoplesearch.im/api/mcp`, OAuth or API key): plain-English B2B people search, LinkedIn profiles and verified work emails for one person or a whole list of companies or names.
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Official remote MCP server (`https://api.sovereignsalesswarm.de/mcp`, OAuth 2.1, read-only): Read German public tenders and available evidence for your SovSales Radar profile.
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Official remote MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1, read-only): search live UK public tenders (Find a Tender & Contracts Finder), profile UK contracting authorities and winning suppliers, and review lot-level competition for B2B public-sector bid teams.
 - [vibeprospecting-mcp (explorium-ai)](https://github.com/explorium-ai/vibeprospecting-mcp) - Remote B2B data access server for compiling lists, researching companies, and enriching contacts.
 
 ### 4. CRM Integrations (HubSpot, Salesforce, etc.)
