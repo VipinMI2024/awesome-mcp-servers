@@ -70,6 +70,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 ### 3. Lead Generation & Enrichment
 
 - [BeReach](https://bereach.ai/linkedin-claude) - Remote MCP server that finds people and companies matching an ideal customer description, reads profiles, finds buying signals and work emails, and prepares first messages. (hosted)
+- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Remote MCP server for Shopify and WooCommerce store leads, B2B contact and tech-stack enrichment, and hiring-intent jobs from ATS career pages. (hosted)
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: add https://api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.
 - [Graviola](https://docs.graviola.dev/connect-your-ai/) - Hosted MCP server for people search, candidate sourcing, available professional contact data, and authorized B2B outreach.
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Official remote MCP server (`https://mcp.leadsets.ai`) with Unlimited B2B Contact Data (paid plans; fair-use rate limits apply): search people and companies, enrich records and verify work emails.
