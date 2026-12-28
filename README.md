@@ -69,6 +69,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [google_workspace_mcp (taylorwilsdon)](https://github.com/taylorwilsdon/google_workspace_mcp) - Comprehensive Google Workspace integration with support for Calendar, Drive, Gmail, Docs, Sheets, and Chats.
 ### 3. Lead Generation & Enrichment
 
+- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Official remote MCP server for B2B prospecting and data enrichment: search companies and people, find verified emails and phone numbers, and run AI lead research. (hosted)
 - [BeReach](https://bereach.ai/linkedin-claude) - Remote MCP server that finds people and companies matching an ideal customer description, reads profiles, finds buying signals and work emails, and prepares first messages. (hosted)
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: add https://api.datacircle.dev/mcp to Claude, ChatGPT or Cursor.
 - [Graviola](https://docs.graviola.dev/connect-your-ai/) - Hosted MCP server for people search, candidate sourcing, available professional contact data, and authorized B2B outreach.
