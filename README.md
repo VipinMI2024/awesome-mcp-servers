@@ -153,7 +153,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [netdata (netdata)](https://github.com/netdata/netdata) - Performance tracking and system metrics analytics for observability, logs, and processes.
 - [shopify-mcp (GeLi2001)](https://github.com/GeLi2001/shopify-mcp) - Connects AI agents to the Shopify Admin API to query products, customers, orders, and inventory.
 - [supabase-mcp (supabase)](https://github.com/supabase/mcp) - Official Supabase MCP server for querying Postgres sales databases, managing schemas, and running Edge Functions. ⭐
-- [The Jobs API](https://thejobsapi.com/docs/mcp) - Find employers advertising specific roles and review the original postings for hiring signals. (hosted)
+- The [Jobs API](https://thejobsapi.com/docs/mcp) - Find employers advertising specific roles and review the original postings for hiring signals. (hosted)
 ### 10. Calendar & Meeting Scheduling
 
 - [google-calendar-mcp (nspady)](https://github.com/nspady/google-calendar-mcp) - Google Calendar MCP server for checking availability, managing multi-calendar events, and scheduling meetings. ⭐
