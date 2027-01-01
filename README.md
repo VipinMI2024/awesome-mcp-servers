@@ -67,6 +67,7 @@ Instead of writing custom code for every combination of AI agent and sales tool,
 - [better-email-mcp (n24q02m)](https://github.com/n24q02m/better-email-mcp) - Node.js-based IMAP/SMTP server supporting App Passwords and auto-discovery for major email providers.
 - [inbox-zero (elie222)](https://github.com/elie222/inbox-zero) - Gmail integration adding inbox categorization, response suggestions, and follow-up tracking.
 - [google_workspace_mcp (taylorwilsdon)](https://github.com/taylorwilsdon/google_workspace_mcp) - Comprehensive Google Workspace integration with support for Calendar, Drive, Gmail, Docs, Sheets, and Chats.
+- [SuperMailbox](https://supermailbox.app/connect-chatgpt-email) - Find prospect replies across connected sales inboxes and draft follow-up emails. (hosted)
 ### 3. Lead Generation & Enrichment
 
 - [BeReach](https://bereach.ai/linkedin-claude) - Remote MCP server that finds people and companies matching an ideal customer description, reads profiles, finds buying signals and work emails, and prepares first messages. (hosted)
